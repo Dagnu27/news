@@ -1,0 +1,58 @@
+@import "@fontsource/noto-sans-ethiopic/400.css";
+@import "@fontsource/noto-sans-ethiopic/600.css";
+@import "@fontsource/noto-sans-ethiopic/700.css";
+@import "./styles/tokens.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Noto Sans Ethiopic", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #3B2A5A;
+  outline-offset: 2px;
+}
+
+/* 56px+ minimum touch targets on primary interactive controls */
+.touch-target {
+  min-height: 56px;
+  min-width: 56px;
+}
+
+.text-scale-s {
+  font-size: 92%;
+}
+.text-scale-m {
+  font-size: 100%;
+}
+.text-scale-l {
+  font-size: 115%;
+}
+.text-scale-xl {
+  font-size: 130%;
+}
+
+.high-contrast {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+.high-contrast button,
+.high-contrast a {
+  outline: 2px solid #000000;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
